@@ -1,0 +1,21 @@
+# Dependencies and local tooling
+node_modules/
+*.log
+.env
+.env.*
+
+# Windows and editor metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Generated application and installer binaries
+release/Ask Many AI/
+release/installer/*.exe
+
+# Local user data and secrets must never be committed
+ask-many-ai/
+*.key
+*.pem

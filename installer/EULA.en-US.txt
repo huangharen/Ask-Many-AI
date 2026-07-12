@@ -1,0 +1,35 @@
+ASK MANY AI END USER LICENSE AGREEMENT
+Version 1.0 | Effective July 12, 2026
+
+Please read this agreement before installing or using Ask Many AI (the “Software”). By selecting “I accept,” installing, copying, or using the Software, you confirm that you have read, understood, and agreed to this agreement. If you do not agree, select “I do not accept” and exit Setup.
+
+1. License Grant
+The project maintainers grant you a limited, non-exclusive, non-transferable license to install and use the Software on Windows devices that you lawfully control. No other rights are granted except as expressly stated in this agreement.
+
+2. Purpose of the Software
+The Software sends user questions to AI service providers configured by the user and presents, compares, and organizes responses from multiple models in one workspace. The Software is not itself an AI service provider and does not guarantee the accuracy, completeness, legality, or continued availability of third-party model output.
+
+3. APIs, Accounts, and Charges
+You are responsible for obtaining and protecting all API keys, accounts, and access rights used with the Software. You are solely responsible for third-party usage charges, quota consumption, account restrictions, and provider terms. You may not use credentials, accounts, or network resources without authorization.
+
+4. Data and Privacy
+The Software stores settings, conversation history, and API configuration locally in the current Windows user’s AppData directory. When you ask a model, run a health check, retrieve a model list, or use web search, relevant request content is transmitted to the provider or search source you selected and is governed by that third party’s privacy policy and terms. Do not submit personal data, trade secrets, or other sensitive material that you are not authorized to disclose.
+
+5. User Responsibilities
+You must comply with applicable law and third-party platform rules. You may not use the Software for unlawful activity, infringement, access-control circumvention, malicious content, or disruption of any network or service. Model output is provided for reference only. Medical, legal, financial, security, or other important decisions should be reviewed by a qualified professional.
+
+6. Copying, Modification, and Distribution
+You may copy the Software for backup purposes. Without written permission from the project maintainers, you may not distribute modified binary installers under the Ask Many AI name or remove copyright, license, or attribution notices. If source code is distributed under a separate open-source license, that license governs the source code; this agreement continues to govern official binary releases.
+
+7. Updates and Termination
+Updates may add, change, or remove features. This license terminates automatically if you materially breach this agreement, and you must stop using and delete the Software. Uninstalling does not automatically remove user data from AppData, helping prevent accidental loss; you may remove that local data separately.
+
+8. Disclaimer of Warranty
+The Software is provided “as is” and “as available.” To the maximum extent permitted by law, the project maintainers disclaim all express or implied warranties, including merchantability, fitness for a particular purpose, error-free or uninterrupted operation, and non-infringement.
+
+9. Limitation of Liability
+To the maximum extent permitted by law, the project maintainers are not liable for indirect, incidental, special, or consequential losses arising from use or inability to use the Software, third-party outages, model output, data loss, account action, or API charges.
+
+10. Entire Agreement
+This agreement is the complete agreement concerning the official binary release. If any part is held unenforceable, the remaining terms remain effective. Continuing installation confirms your acceptance.
+
